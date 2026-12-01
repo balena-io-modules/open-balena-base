@@ -2,6 +2,8 @@
 
 set -e
 
+/etc/s6-overlay/scripts/check-user-bundles.sh
+
 DOCKER_ENV=/etc/docker.env
 
 # Populate the docker env file with all container environment variables.
