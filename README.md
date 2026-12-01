@@ -34,3 +34,18 @@ Certificates and `/balena` files must exist before the container starts.
 
 Files in `/run/s6/container_environment` are world-readable and include the
 generated secrets.
+
+## Services (s6-overlay)
+
+Define services in `/etc/s6-overlay/s6-rc.d/<name>/`. Add each service to the
+`user` bundle with an empty file at
+`/etc/s6-overlay/user-bundles.d/user/contents.d/<name>`.
+
+s6-overlay ignores `user-bundles.d` when `s6-rc.d/user` exists, which drops
+the base services. `s6-init` exits with an error if `s6-rc.d/user` or `user2`
+exists. Move the entries in the derived image:
+
+```sh
+mkdir -p config/s6-overlay/user-bundles.d
+git mv config/s6-overlay/s6-rc.d/user config/s6-overlay/user-bundles.d/user
+```
