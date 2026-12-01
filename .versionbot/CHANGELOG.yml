@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update Node.js to v26.14.0
+      hash: a4e9192b5115221653f3373c65ec263a6a3e1d70
+      body: |
+        Update node from 26.13.1 to 26.14.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 22.2.4
+  title: ""
+  date: 2026-12-01T00:13:04.431Z
+- commits:
     - subject: Update debian:13 Docker digest to 3cda3ca
       hash: fac6ceabdcf82ae2094fd9b3450c7b66efe4a5de
       body: |
