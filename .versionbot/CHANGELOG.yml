@@ -1,4 +1,23 @@
 - commits:
+    - subject: Move s6-overlay user bundle to user-bundles.d
+      hash: 045228eea997bd30d3c3f2663e1ca3e29e4eec11
+      body: |
+        s6-overlay 3.2.3.2 deprecates bundles in s6-rc.d/user. If s6-rc.d/user
+        exists, rc.init drops user-bundles.d from the compile, so a derived
+        image that still uses s6-rc.d/user would silently lose the base
+        services. s6-init now exits with an error if s6-rc.d/user or user2
+        exists. Derived images must move their entries to user-bundles.d.
+      footer:
+        Change-type: major
+        change-type: major
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 23.0.0
+  title: ""
+  date: 2026-12-08T16:04:31.820Z
+- commits:
     - subject: Update Node.js to v26.14.0
       hash: a4e9192b5115221653f3373c65ec263a6a3e1d70
       body: |
