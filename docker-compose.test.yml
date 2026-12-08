@@ -35,6 +35,10 @@ services:
         /opt/bats/node_modules/.bin/bats /usr/src/app/tests/s6_env.bats
 
         echo ""
+        echo "=== Running user bundle tests ==="
+        /opt/bats/node_modules/.bin/bats /usr/src/app/tests/user_bundles.bats
+
+        echo ""
         echo "=== Running configure-balena kid tests ==="
         /opt/bats/node_modules/.bin/bats /usr/src/app/tests/configure_balena_kid.bats
 
