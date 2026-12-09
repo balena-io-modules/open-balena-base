@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update Node.js to v26.15.0
+      hash: c4eb05240860acec31ccc6cefdca9f01a7a5c64b
+      body: |
+        Update node from 26.14.0 to 26.15.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 23.0.1
+  title: ""
+  date: 2026-12-09T10:17:07.299Z
+- commits:
     - subject: Move s6-overlay user bundle to user-bundles.d
       hash: 045228eea997bd30d3c3f2663e1ca3e29e4eec11
       body: |
