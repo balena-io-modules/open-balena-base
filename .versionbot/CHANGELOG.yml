@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update debian:13 Docker digest to a6a49c7
+      hash: 335c5a797789dd0fed462425c0fa0a8e6d01055f
+      body: |
+        Update debian
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 23.0.3
+  title: ""
+  date: 2026-12-19T03:23:01.965Z
+- commits:
     - subject: Update Node.js to v26.15.1
       hash: 0cf16e12750ba6465f5edcb505f5bcdc85ad40b0
       body: |
