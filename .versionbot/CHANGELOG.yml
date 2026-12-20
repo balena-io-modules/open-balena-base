@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update debian:13 Docker digest to db311a2
+      hash: eda99d789959d82c60ec3eee3f43c89f603b1932
+      body: |
+        Update debian
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 23.0.4
+  title: ""
+  date: 2026-12-20T21:11:12.648Z
+- commits:
     - subject: Update debian:13 Docker digest to a6a49c7
       hash: 335c5a797789dd0fed462425c0fa0a8e6d01055f
       body: |
