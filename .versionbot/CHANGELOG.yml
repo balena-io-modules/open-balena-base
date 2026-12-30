@@ -1,4 +1,18 @@
 - commits:
+    - subject: "configure-balena.sh: Drop ADMIN_HOST from default HOSTS_CONFIG"
+      hash: 15bfe7067d0474a77cbd023f65275bcfba245bf6
+      body: ""
+      footer:
+        Change-type: major
+        change-type: major
+        See: https://balena.fibery.io/Work/Project/3226
+        see: https://balena.fibery.io/Work/Project/3226
+      author: Thodoris Greasidis
+      nested: []
+  version: 24.0.0
+  title: ""
+  date: 2026-12-30T09:07:04.873Z
+- commits:
     - subject: Update debian:13 Docker digest to db311a2
       hash: eda99d789959d82c60ec3eee3f43c89f603b1932
       body: |
